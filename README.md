@@ -74,8 +74,8 @@ I am a **B.E. Information Technology undergraduate** at **K.C. College of Engine
 ## 📊 GitHub Analytics & Streak
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=mystery6174&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mystery6174&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api?username=mystery6174&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mystery6174&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
@@ -88,7 +88,7 @@ I am a **B.E. Information Technology undergraduate** at **K.C. College of Engine
 
 <div align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=mystery6174&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6" alt="GitHub Trophies" />
+    <img src="https://github-trophies.vercel.app/?username=mystery6174&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6" alt="GitHub Trophies" />
   </a>
 </div>
 
